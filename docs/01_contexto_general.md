@@ -1,6 +1,6 @@
 # 01 — Contexto General
 
-**Última actualización:** 2026-12-30
+**Última actualización:** 2027-01-02
 
 ## 1. Descripción general confirmada
 
@@ -11,9 +11,12 @@ El núcleo del juego descrito hasta el momento combina:
 - Decoración y personalización de una **casa** (múltiples pisos y espacios), **panadería-cafetería** y **jardín**.
 - **Personajes y NPCs humanos**, con personalización de personajes y posibilidad de caminar por los escenarios e interactuar con los elementos.
 - **Mascota(s)** personalizables con artículos estéticos.
-- **Economía interna** basada en la moneda **mandarina**, una tienda con distintos departamentos, monetización (compra de monedas con dinero real y opción de anuncios diarios) y **tablón de pedidos** vinculado a la panadería-cafetería y al jardín.
+- **Economía interna** basada en la moneda **mandarina**, una tienda con distintos departamentos, compra de monedas con dinero real, un **pase mensual de pago**, opción de anuncios diarios y **tablón de pedidos** vinculado a la panadería-cafetería y al jardín.
+- El **pase mensual** da acceso al tercer piso de la casa, una cantidad fija de mandarinas, artículos exclusivos de la tienda, un multiplicador de recompensas de pedidos y una cantidad fija de pedidos adicionales. Los beneficios terminan al finalizar el mes en que se realiza la suscripción.
 - **Progresión gradual**: no todo está disponible desde el inicio; distintos espacios y artículos se desbloquean mediante logros, compras previas o pago.
 - **Álbum de fotos** para guardar capturas del momento y recuerdos/imágenes generadas por logros.
+- **Diario vinculado al calendario** para anotar fechas y detalles importantes, como citas y aniversarios.
+- **Entregas por la ciudad** con medios de transporte que se pueden conseguir en la tienda.
 - **Zonas por tiempo limitado** (playa y montaña) accesibles mediante transporte, con tiendas exclusivas y minijuegos exclusivos.
 - **Sistema de correspondencia** entre ciudades reales/configuradas, con tiempo de entrega calculado según la distancia.
 - **Notificaciones al teléfono** para eventos con temporizador (por ejemplo, cocina/horneado y pedidos listos para entregar).

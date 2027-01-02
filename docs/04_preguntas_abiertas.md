@@ -1,6 +1,6 @@
 # 04 — Preguntas Abiertas y Decisiones Pendientes
 
-**Última actualización:** 2026-12-30
+**Última actualización:** 2027-01-02
 
 Lista de preguntas para responder entre tú y tu novio en las próximas sesiones. Ninguno de estos puntos se asumirá hasta que lo confirmen.
 
@@ -18,7 +18,7 @@ Lista de preguntas para responder entre tú y tu novio en las próximas sesiones
 ## 3. Casa, pisos y espacios
 - [ ] ¿Qué espacios existen exactamente en el **Piso 1** y en el **Piso 2**? (En la referencia aparece `Sala`; en el texto mencionaron dormitorio, salón de arte y juegos, cuarto de juegos y cuarto artístico).
 - [ ] ¿El «salón de arte y juegos» es **un solo cuarto** o **dos cuartos separados** (cuarto de juegos + cuarto artístico)?
-- [ ] ¿Qué contenido tendrá el **Piso 3** desbloqueable? ¿Se paga con **dinero real** o con **monedas mandarina**?
+- [ ] ¿Qué contenido inicial tendrá el **Piso 3** al acceder mediante el pase mensual? ¿Qué ocurre con los muebles colocados cuando vence el acceso al finalizar el mes?
 - [ ] Al pasar entre espacios **por una puerta**, ¿se eliminan los botones rápidos de la barra superior o coexisten?
 - [ ] En el **cuarto artístico**:
   - ¿Qué herramientas de dibujo tendrá? (pinceles, colores, borrador, capas, deshacer, stickers).
@@ -43,13 +43,20 @@ Lista de preguntas para responder entre tú y tu novio en las próximas sesiones
   - ¿La interfaz de compra se mantiene igual entre departamentos o también cambia ligeramente de estilo/color por piso?
 - [ ] En el departamento de electrodomésticos, ¿qué cadena de mejoras habrá además de la licuadora? (hornos, batidoras, cafeteras, etc.).
 - [ ] ¿Qué recompensas darán los **anuncios diarios** y cuál es el límite por día?
-- [ ] ¿Habrá paquetes de monedas mandarina, suscripción o solo compras puntuales (como el 3.er piso)?
+- [ ] ¿Qué paquetes de monedas mandarina se ofrecerán además del pase mensual de pago?
+- [ ] ¿Cuánto costará el pase mensual y cómo se renovará? ¿Un pase cubre a la pareja o cada integrante necesita uno? ¿Qué zona horaria se usará para determinar el fin del mes?
+- [ ] ¿Cuántas mandarinas entrega el pase y cuándo se acreditan? ¿En qué billetera se depositan?
+- [ ] ¿Qué artículos serán exclusivos del pase y qué ocurre con el uso de los ya adquiridos al vencer? ¿Se conservan las mandarinas ya acreditadas?
+- [ ] ¿Cuál será el multiplicador de recompensas de pedidos y cómo se redondearán las mandarinas?
+- [ ] ¿Cuántos pedidos adicionales ofrece el pase, cuándo se renuevan y son compartidos por la pareja?
 
 ## 6. Panadería-cafetería, entregas y jardín
 - [ ] ¿En qué consiste **extender** la panadería-cafetería? (más cuadrícula, más mesas, más hornos, más tipos de recetas).
 - [ ] ¿Los clientes NPCs entran, piden y pagan automáticamente, o requieren atención manual del jugador?
 - [ ] ¿Los pedidos del **tablón de pedidos** se comparten entre la pareja? ¿Tienen fecha/hora límite o expiran?
-- [ ] ¿Cómo funciona el **medio de transporte** para entregar pedidos? (¿Se compra/mejora? ¿Es bicicleta, moto, furgoneta? ¿La entrega ocurre por temporizador o hay escena/minijuego de recorrido?).
+- [ ] ¿Qué medios de transporte se venderán para entregar pedidos y se podrán mejorar?
+- [ ] ¿Cómo se recorre la ciudad durante la entrega? ¿Qué controles, rutas y tiempos tendrá el viaje?
+- [ ] ¿En qué departamento de la tienda se ofrecerá el transporte y qué moneda se usará para adquirirlo?
 - [ ] En el **jardín**:
   - ¿Qué le pasa a una planta si no se riega a tiempo? (¿se marchita o solo pausa su crecimiento?).
   - ¿Un cultivo da una sola cosecha o varias?
@@ -76,3 +83,8 @@ Lista de preguntas para responder entre tú y tu novio en las próximas sesiones
 - [ ] Motor/tecnología deseada (ej. Godot, Unity, Flutter, React Native, Phaser/Web, etc.).
 - [ ] Experiencia y roles del equipo (quién programa, quién hace arte, tiempo disponible).
 - [ ] Presupuesto aproximado para servicios en la nube/notificaciones/publicación en tiendas.
+
+## 11. Diario y calendario
+- [ ] ¿Las entradas del diario son compartidas por la pareja, personales o ambas?
+- [ ] ¿Qué detalles admite cada entrada? ¿Se pueden repetir fechas, por ejemplo aniversarios anuales?
+- [ ] ¿El calendario enviará recordatorios? ¿Con cuánta anticipación?

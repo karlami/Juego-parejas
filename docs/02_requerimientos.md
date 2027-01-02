@@ -1,6 +1,6 @@
 # 02 — Requerimientos
 
-**Última actualización:** 2026-12-30  
+**Última actualización:** 2027-01-02  
 **Convención de estados:**
 - `Confirmado (alto nivel)`: solicitado explícitamente por el usuario; falta bajar a reglas finas si aplica.
 - `Por detallar`: mencionado con ejemplos orientativos o términos ambiguos que requieren confirmación.
@@ -44,7 +44,7 @@
 |---|---|---|---|
 | RF-09 | La casa permite decorar a gusto colocando sillones, muebles y cambiando colores de todos los elementos. | Confirmado (alto nivel) | Inspiración declarada: *Tsuki Odyssey*. |
 | RF-10 | Se puede cambiar textura y elementos de la casa (paredes, pisos, etc. — alcance exacto por definir). | Confirmado (alto nivel) | También aplica a panadería y jardín. |
-| RF-11 | Estructura de **2 pisos**, más un **3.er piso desbloqueable con pago**. | Confirmado (alto nivel) | Por definir si es pago con dinero real o con monedas mandarina, y qué contenido alberga cada piso. |
+| RF-11 | Estructura de **2 pisos**, más un **3.er piso accesible mediante el pase mensual de pago**. La pareja puede usarlo y colocar muebles durante la vigencia del pase. | Confirmado (alto nivel) | Por definir qué contenido alberga cada piso y qué ocurre con los muebles al vencer el pase (RF-49). |
 | RF-12 | Espacios mencionados en la casa: dormitorio, cuarto/salón de juegos y cuarto artístico. | Por detallar | Confirmar si «salón de arte y juegos», «cuarto juegos» y «cuarto artístico» son 2 cuartos separados o 1 compartido. |
 | RF-13 | En el cuarto artístico se puede **dibujar en tiempo real** y debe ser personalizable. | Confirmado (alto nivel) | Por definir herramientas de dibujo, si ambos pueden dibujar simultáneamente y si los dibujos se exponen en la casa / álbum. |
 | RF-14 | Para pasar de un espacio a otro dentro de la casa, el personaje cruza una **puerta**. | Confirmado (alto nivel) | Contrastar con los botones de navegación rápida visibles en la imagen de referencia (ver [04_preguntas_abiertas.md](04_preguntas_abiertas.md)). |
@@ -77,7 +77,7 @@
 | RF-25 | Presencia de **clientes** en la panadería-cafetería. | Confirmado (alto nivel) | Recordar: NPCs humanos. Comportamiento por definir. |
 | RF-26 | Se puede **hornear / cocinar** productos para cumplir el tablón de pedidos. | Confirmado (alto nivel) | Los artículos tienen tiempo de preparación (ejemplo mencionado: 2 horas). |
 | RF-27 | Posibilidad de cambiar textura y elementos de la panadería-cafetería. | Confirmado (alto nivel) | Mismo principio de personalización que la casa y el jardín. |
-| RF-28 | Sistema de **entrega de pedidos** mediante un **medio de transporte** para llevar los pedidos. | Confirmado (alto nivel) | Definir tipos de transporte, si la entrega es interactiva/animada/por tiempo, etc. |
+| RF-28 | Entregar pedidos mediante un **medio de transporte**, recorriendo la ciudad hasta el lugar de entrega. | Confirmado (alto nivel) | Definir el recorrido, los controles y si intervienen tiempos de viaje. Ver RF-56. |
 | RF-29 | Notificación que indique cuándo un artículo/pedido está listo para entregar. | Confirmado (alto nivel) | Ver sección K (Notificaciones). |
 
 ---
@@ -139,6 +139,36 @@
 |---|---|---|---|
 | RF-46 | Envío de **notificaciones al teléfono** para eventos con duración/temporizador. | Confirmado (alto nivel) | Ejemplo dado: artículos cocinados/horneados (ej. 2 horas) avisan cuando están listos. |
 | RF-47 | Notificación cuando un pedido esté listo para entregar. | Confirmado (alto nivel) | También evaluar a futuro si riego, cartas entrantes, reinicio de tienda o zonas temporales enviarán notificaciones. |
+
+---
+
+## M. Pase mensual
+
+| ID | Requerimiento | Estado | Notas / Origen |
+|---|---|---|---|
+| RF-48 | Ofrecer un **pase mensual** adquirido con **dinero real**. Sus beneficios terminan al finalizar el mes en que se realiza la suscripción. | Confirmado (alto nivel) | Precio, forma de cobro, renovación y zona horaria del vencimiento por definir. |
+| RF-49 | El pase permite acceder al **tercer piso de la casa**, usarlo y decorarlo con muebles durante su vigencia. El acceso termina al finalizar el mes de suscripción. | Confirmado (alto nivel) | Definir qué sucede con los muebles colocados al vencer el pase. |
+| RF-50 | El pase otorga una **cantidad fija de mandarinas**. | Confirmado (alto nivel) / cantidad por definir | Definir cantidad, momento de entrega y si la reciben ambos integrantes o el mundo compartido. |
+| RF-51 | El pase da acceso a **artículos exclusivos de la tienda** durante su vigencia. El acceso termina al finalizar el mes de suscripción. | Confirmado (alto nivel) | Definir catálogo, condiciones de compra y uso de artículos ya adquiridos al vencer el pase. |
+| RF-52 | Durante su vigencia, el pase aplica un **multiplicador a las mandarinas obtenidas al completar pedidos** del tablón. | Confirmado (alto nivel) / multiplicador por definir | Se mencionó **1.5×** como ejemplo. Definir el valor final y el redondeo. |
+| RF-53 | Durante su vigencia, el pase da acceso a una **cantidad fija de pedidos adicionales** en el tablón. | Confirmado (alto nivel) / cantidad por definir | Definir cantidad, frecuencia de renovación y si los pedidos se comparten entre ambos integrantes. |
+
+---
+
+## N. Diario y calendario
+
+| ID | Requerimiento | Estado | Notas / Origen |
+|---|---|---|---|
+| RF-54 | Incluir un **diario vinculado al calendario** del juego. | Confirmado (alto nivel) | Definir si el diario es compartido o personal y cómo se consultan las entradas desde el calendario. |
+| RF-55 | Permitir anotar **fechas importantes y detalles asociados**, como citas y aniversarios. | Confirmado (alto nivel) | Definir los campos de cada entrada y si se permiten fechas recurrentes o recordatorios. |
+
+---
+
+## O. Transporte para entregas
+
+| ID | Requerimiento | Estado | Notas / Origen |
+|---|---|---|---|
+| RF-56 | Los jugadores pueden conseguir en la **tienda** los medios de transporte para entregar pedidos. | Confirmado (alto nivel) | Definir tipos de transporte, precios y en qué departamento se ofrecen. |
 
 ---
 
